@@ -1,0 +1,706 @@
+:root {
+    --instagram-gradient: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285aeb 90%);
+}
+
+* {
+    outline: none;
+    font-family: "Poppins", sans-serif;
+}
+
+::-webkit-scrollbar {
+    display: none;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    background-color: teal;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+
+    .phone {
+        height: 100vh;
+        height: 600px;
+        height: 100vh;
+        width: 320px;
+        /* background-color: white; */
+        display: flex;
+        justify-content: center;
+
+        .phonecase {
+            border: 1px solid bisque;
+            height: 600px;
+            height: 99.5vh;
+            height: 99%;
+            width: 320px;
+            border-radius: 25px;
+            background-color: white;
+            box-shadow: black 4px 1px 20px;
+            
+
+            .inner-case {
+                border: 5px solid black;
+                height: 580px;
+                height: 97.9vh;
+                height: 98.4%;
+                border-radius: 25px;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+
+                .top-bar {
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    gap: 20px;
+                    background-color: rgba(0, 0, 0, 0.062);
+                    padding: 6px 10px;
+                    cursor: pointer;
+
+                    .camera {
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+    
+                        .black-block {
+                            height: 25px;
+                            width: 130px;
+                            background-color: black;
+                            border-radius: 15px;
+                        }
+                    }
+                    .menu-bar {
+                        display: flex;
+                        align-items: center;
+                        justify-content: space-between;
+                        gap: 30px;
+
+                        .left, .right {
+                            display: flex;
+                            align-items: center;
+                            justify-content: space-between;
+                            gap: 5px;
+                            font-weight: 600;
+                        }
+                        
+                        .right {
+
+                            .bi.bi-battery-charging {
+                                transform: scale(-1, -1);
+                                margin: 0;
+                            }
+                        }
+
+                        .right:nth-child(:last-child) {
+                            gap: 5px;
+                        }
+                    }
+                }
+
+                input[type=checkbox] {
+                    display: none;
+                    opacity: 0;
+                }
+
+                .menu {
+                    height: 78.5%;
+                    width: 288px;
+                    margin: 0 0px;
+                    background-color: #161824f9;
+                    position: absolute;
+                    border-radius: 20px;
+                    font-size: .7rem;
+                    color: white;
+                    padding: 3rem .5rem;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 1.5rem;
+                    height: 0;
+                    overflow: hidden;
+                    opacity: 0;
+                    padding: 0;
+                    transition: .2s linear;
+
+                    .infos {
+                        display: flex;
+                        align-items: center;
+                        justify-content: space-between;
+                    }
+
+                    .options {
+                        display: grid;
+                        grid-template-columns: repeat(auto-fit, minmax(60px, 1fr));
+                        gap: .5rem;
+                        align-items: flex-start;
+
+                        .option-block {
+                            /* background-color: white; */
+                            height: 85px;
+                            border-radius: 10px;
+
+                            a {
+                                text-decoration: none;
+                                color: white;
+
+                                .option-image-block {
+                                    background-color: rgba(128, 128, 128, 0.532);
+                                    border-radius: 10px;
+                                    height: 65px;
+                                    width: 100%;
+                                    background-color: rgba(128, 128, 128, 0.233);
+                                    display: flex;
+                                    align-items: center;
+                                    justify-content: center;
+                                    cursor: pointer;
+
+                                    svg, img {
+                                        height: 30px;
+                                        width: 30px;
+                                    }
+                                }
+                            }
+
+                            .option-text {
+                                font-size: .7rem;
+                                padding: 0 .1rem;
+                                text-align: center;
+                            }
+                        }
+                    }
+                }
+
+                input[type=checkbox]:checked ~ .menu {
+                    height: 81.5%;
+                    opacity: 1;
+                    overflow: unset;
+                    padding: 3rem .5rem;
+                }
+
+                .phone-main {
+                    padding: 0 5px 0 5px;
+                    overflow: scroll;
+                    font-size: .9rem;
+                    background-color: white;
+
+                    .page-title {
+                        font-size: 2rem;
+                        font-weight: 700;
+                        margin: .5rem 0 0 0;
+                        text-align: center;
+                    }
+
+                    a {
+                        text-decoration: none;
+                    }
+
+                    .parcours {
+                        display: grid;
+                        grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+                        gap: 1.5rem;
+                        align-items: flex-start;
+
+                        .box {
+                            border-radius: 10px;
+
+                            .image {
+                                height: 13rem;
+                                width: 100%;
+                                background-color: #31a5e0;
+                                display: flex;
+                                align-items: center;
+                                justify-content: center;
+                                border-radius: 10px 10px 0 0;
+
+                                img {
+                                    width: 12.5rem;
+                                }
+                            }
+
+                            .title, .description {
+                                background-color: white;
+                                min-height: unset;
+                                max-height: unset;
+                                padding: 0 .5rem .5rem .5rem;
+                            }
+
+                            .title {
+                                font-weight: 600;
+                                font-size: 1rem;
+                                text-align: center;
+                            }
+
+                            .description {
+                                border-radius: 0 0 10px 10px;
+                            }
+                        }
+                    }
+
+                    /* Home */
+                    &.home {
+                        .welcome-text {
+                        text-align: center;
+
+                        .point-down {
+                            transform: scale(1, 1);
+                        }
+                        }
+                        .social-medias {
+                            
+                            .media {
+                                /* border: 1px solid teal; */
+                                padding: 1px;
+                                border-radius: 20px;
+                                margin: 1rem;
+                                display: flex;
+                                font-weight: bold;
+                                align-items: center;
+                                justify-content: center;
+                                /* gap: 10px; */
+                                color: white;
+                                font-size: .7rem;
+                                text-decoration: none;
+
+                                &.facebook {
+                                    background-color: #285aeb;
+                                }
+                                &.instagram {
+                                    background: var(--instagram-gradient);
+                                }
+                                &.twitter {
+                                    background-color: lightskyblue;
+                                }
+                                &.snapchat {
+                                    background-color: #fffc00;
+                                }
+                                &.threads {
+                                    background-color: #000;
+                                }
+                                &.linkedin {
+                                    background-color: #0b66c3;
+                                }
+                                &.tik-tok {
+                                    background-color: #161824;
+                                }
+                                &.twitch {
+                                    background-color: #9146ff;
+                                }
+                                &.telegram {
+                                    background-color: #31a5e0;
+                                }
+                                &.youtube {
+                                    background-color: red;
+                                }
+                                &.whatsapp {
+                                    background-color: #6dda82;
+                                }
+                                &.mail {
+                                    color: black;
+                                    border: 1px solid black;
+
+                                    img {
+                                        height: 20px;
+                                        width: 27px;
+                                    }
+                                }
+                                svg {
+                                    height: 100%;
+                                    /* border: 1px solid black; */
+                                    padding: 0 10px;
+                                    /* border-radius: 20px; */
+                                }
+                                img {
+                                    width: 30px;
+                                    padding: 0 10px;
+                                    /* border-radius: 20px; */
+                                }
+                                p {
+                                    text-align: center;
+                                }
+                            }
+                        }
+                        .copyright {
+                            text-align: center;
+                        }
+                    }
+
+                    /* About */
+                    &.about {
+                        
+                        
+                    }
+
+                    &.contact {
+                        padding: auto auto 2rem auto;
+
+                        .section-title {
+                            font-weight: 600;
+                        }
+
+                        a {
+                            color: none;
+                        }
+
+                        hr {
+                            margin: 1rem 0;
+                        }
+
+                        form {
+                            display: flex;
+                            flex-direction: column;
+                            align-items: flex-start;
+                            gap: .5rem;
+
+                            input[type=text], input[type=tel], input[type=email], textarea {
+                                border: .01rem solid black;
+                                border: none;
+                                border-bottom: 2px solid black;
+                                border-radius: 10px 10px 0 0;
+                                background-color: rgba(128, 128, 128, 0.084);
+                                padding: .5rem;
+                                width: 94%;
+                            }
+
+                            textarea {
+                                height: 7rem;
+                            }
+
+                            .form-buttons {
+                                display: flex;
+                                align-items: center;
+                                justify-content: center;
+                                gap: 1rem;
+
+                                input {
+                                    width: 5rem;
+                                    height: 2.5rem;
+                                    border: none;
+                                    border-radius: 5px;
+                                    font-weight: 600;
+                                }
+
+                                input[type=submit] {
+                                    background-color: #0b66c3;
+                                    color: white;
+                                }
+
+                                input[type=reset] {
+                                    color: #0b66c3;
+                                    background-color: rgba(128, 128, 128, 0.084);
+                                }
+                            }
+                        }
+
+                        .contact-grid {
+
+                            .social-medias {
+                                display: grid;
+                                grid-template-columns: repeat(auto-fit, minmax(40px, 1fr));
+                                gap: .5rem;
+                                align-items: flex-start;
+                            
+                                .media {
+                                    /* border: 1px solid teal; */
+                                    padding: .5rem;
+                                    border-radius: 20px;
+                                    /* margin: 1rem; */
+                                    display: flex;
+                                    font-weight: bold;
+                                    align-items: center;
+                                    justify-content: center;
+                                    /* gap: 10px; */
+                                    color: white;
+                                    font-size: .7rem;
+                                    text-decoration: none;
+                                    height: 25px;
+    
+                                    &.facebook {
+                                        background-color: #285aeb;
+                                    }
+                                    &.instagram {
+                                        background: var(--instagram-gradient);
+                                    }
+                                    &.twitter {
+                                        background-color: lightskyblue;
+                                    }
+                                    &.snapchat {
+                                        background-color: #fffc00;
+                                    }
+                                    &.threads {
+                                        background-color: #000;
+                                    }
+                                    &.linkedin {
+                                        background-color: #0b66c3;
+                                    }
+                                    &.tik-tok {
+                                        background-color: #161824;
+                                    }
+                                    &.twitch {
+                                        background-color: #9146ff;
+                                    }
+                                    &.telegram {
+                                        background-color: #31a5e0;
+                                    }
+                                    &.youtube {
+                                        background-color: red;
+                                    }
+                                    &.whatsapp {
+                                        background-color: #6dda82;
+                                    }
+                                    &.mail {
+                                        color: black;
+                                        border: 1px solid black;
+    
+                                        img {
+                                            height: 20px;
+                                            width: 27px;
+                                        }
+                                    }
+                                    svg {
+                                        height: 100%;
+                                        /* border: 1px solid black; */
+                                        /* padding: 0 10px; */
+                                        /* border-radius: 20px; */
+                                    }
+                                    img {
+                                        width: 30px;
+                                        /* padding: 0 10px; */
+                                        /* border-radius: 20px; */
+                                    }
+                                    p {
+                                        text-align: center;
+                                        display: none;
+                                    }
+                                }
+                            }
+                        }
+                    }
+
+                    &.football {
+                        background-color: whitesmoke;
+
+                        .parcours {
+                            
+                            .box {
+
+                                &:nth-child(1) {
+
+                                    > .image {
+                                        background-color: black;
+                                    }
+                                }
+
+                                &:nth-child(2) {
+
+                                    > .image {
+                                        background-color: lightblue;
+                                    }
+                                }
+
+                                &:nth-child(3) {
+
+                                    > .image {
+                                        background-color: green;
+                                    }
+                                }
+
+                                &:nth-child(4) {
+
+                                    > .image {
+                                        background-color: red;
+                                    }
+                                }
+
+                                &:nth-child(5) {
+
+                                    > .image {
+                                        background-color: lightblue;
+                                    }
+                                }
+                            }
+                        }
+                    }
+
+                    &.studies {
+
+                    }
+
+                    &.experiencies {
+
+                        .parcours {
+
+                            .box {
+
+                                &:nth-child(2) {
+                                    
+                                    .image {
+
+                                        img {
+                                            width: 11rem;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+
+                    &.skills {
+
+                        .parcours {
+
+                            .box {
+
+                                .description {
+
+                                    .field {
+                                        background-color: rgba(128, 128, 128, 0.183);
+                                        height: 1rem;
+                                        width: 100%;
+                                        border-radius: 5px;
+
+                                        .percentage {
+                                            background-color: teal;
+                                            height: 1rem;
+                                            border-radius: 5px;
+                                            color: white;
+                                            font-weight: 500;
+                                            display: flex;
+                                            align-items: center;
+                                            justify-content: flex-start;
+                                            padding: 0 .2rem;
+                                        }
+                                    }
+                                }
+                                
+                                &:nth-child(1) {
+
+                                    .description {
+
+                                        .field {
+    
+                                            .percentage {
+                                                width: 41%;
+                                            }
+                                        }
+                                    }
+                                }
+
+                                &:nth-child(2) {
+
+                                    .description {
+
+                                        .field {
+    
+                                            .percentage {
+                                                width: 18%;
+                                            }
+                                        }
+                                    }
+                                }
+
+                                &:nth-child(3) {
+
+                                    .description {
+
+                                        .field {
+    
+                                            .percentage {
+                                                width: 24%;
+                                            }
+                                        }
+                                    }
+                                }
+
+                                &:nth-child(4) {
+
+                                    .description {
+
+                                        .field {
+    
+                                            .percentage {
+                                                width: 47%;
+                                            }
+                                        }
+                                    }
+                                }
+
+                                &:nth-child(5) {
+
+                                    .description {
+
+                                        .field {
+    
+                                            .percentage {
+                                                width: 55%;
+                                            }
+                                        }
+                                    }
+                                }
+
+                                &:nth-child(6) {
+
+                                    .description {
+
+                                        .field {
+    
+                                            .percentage {
+                                                width: 37%;
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+
+                    &.projects {
+
+                    }
+
+                    &.languages {
+
+                    }
+
+                    &.hobbies {
+
+                    }
+                }
+
+                .nav-buttons {
+                    display: flex;
+                    align-items: left;
+                    justify-content: space-between;
+                    background-color: rgba(0, 0, 0, 0.062);
+                    background-color: transparent;
+                    padding: 7.5px 50px;
+                    cursor: pointer;
+                    
+                    .swiper-up {
+                        height: 5px;
+                        width: 200px;
+                        background-color: grey;
+                        border-radius: 10px;
+                    }
+                }
+            }
+        }
+        .volume-up, .volume-down {
+            background-color: bisque;
+            height: 50px;
+            width: 2px;
+        }
+        .volume-up {
+            transform: translate(-316px, 145px);
+        }
+        .volume-down {
+            transform: translate(-318px, 200px);
+        }
+        .power-button {
+            background-color: bisque;
+            height: 45px;
+            width: 2px;
+            transform: translate(-4px, 145px);
+        }
+    }
+}
